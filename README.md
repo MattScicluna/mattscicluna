@@ -1,5 +1,6 @@
 # Hi there 👋
 
+- 💼 **AI/ML Scientist at [Helix](https://www.helix.com/)**  
 - 🎓 **Ph.D. Candidate in Bioinformatics** at Université de Montréal  
   Affiliations: [Mila – Quebec AI Institute](https://mila.quebec/), Montreal Heart Institute (MHI), and IRIC  
   Thesis: *On the Visualization of Genetic Data*  
@@ -9,7 +10,7 @@
 - 🎤 **Talks**: *How to Visualize a Biobank, Lessons from the All of Us UMAP Scandal* (MHI, 2024–25), *What Every Biologist Should Know About Manifold Learning* (IRIC, 2023)  
 - 🏆 **Awards**: NSERC CGS-D, Michael Smith Foreign Study Supplement, Canadian Bioinformatics Hub Training Award, Ontario Graduate Scholarship  
 - 💻 **Skills**: Python, Bash, LaTeX, SLURM, Nextflow, PLINK, Git, AWS  
-- 🌐 **Links**: [LinkedIn](https://www.linkedin.com/in/mattscicluna/) · [Google Scholar](https://scholar.google.com)  
+- 🌐 **Links**: [Website](https://mattscicluna.github.io/) · [LinkedIn](https://www.linkedin.com/in/mattscicluna/) · [Google Scholar](https://scholar.google.com)  
 - 🙂 Pronouns: he/him
 
 ---
@@ -25,5 +26,5 @@
 
 ---
 
-✨ Maintainer & contributor to: [PHATE](https://github.com/KrishnaswamyLab/PHATE), [scprep](https://github.com/KrishnaswamyLab/scprep), [graphtools](https://github.com/KrishnaswamyLab/graphtools)  
+✨ Maintainer & contributor to: [manylatents](https://github.com/latent-reasoning-works/manylatents) (and [manylatents-omics](https://github.com/latent-reasoning-works/manylatents-omics)), [PHATE](https://github.com/KrishnaswamyLab/PHATE), [scprep](https://github.com/KrishnaswamyLab/scprep), [graphtools](https://github.com/KrishnaswamyLab/graphtools)  
 📢 (Previously) Organizer: [Bio+AI Reading Group](https://mattscicluna.github.io/biology-AI-reading-group/schedule/) at Mila, *Machine Learning on Molecules (MoML 2023)* conference
